@@ -1,8 +1,14 @@
 <h1 align="center">Hey! ^_~ Nice to see you.</h1>
 <h3 align="center">Welcome to my page! I'm Vishal, Fullstack developer from India 🚩</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vishal1071" alt="vishal1071" /></a> </p>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Vishal1071&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![](https://nirzak-streak-stats.vercel.app/?user=Vishal1071&theme=dark&hide_border=false)<br/>
 
+---
+[![](https://visitcount.itsvg.in/api?id=Vishal1071&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 - 🔭 I’m currently working on **event management**
 
 - 🌱 I’m currently learning **AI, LLm, genAi**
